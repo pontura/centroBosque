@@ -119,17 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!114 &37541377 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2108309108318156555, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &37896594
 GameObject:
   m_ObjectHideFlags: 0
@@ -182,8 +171,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -205,7 +192,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -420,6 +406,7 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -473,7 +460,7 @@ GameObject:
   - component: {fileID: 109092797}
   - component: {fileID: 109092796}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -560,8 +547,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -583,7 +568,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -650,8 +634,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -673,7 +655,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -688,17 +669,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &151207993 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1452197311088535245, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!114 &228598396 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 773179721136513870, guid: 227cad7ef125c474bacd7e57f40b4b9d, type: 3}
@@ -722,7 +692,7 @@ GameObject:
   - component: {fileID: 256509767}
   - component: {fileID: 256509768}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -763,8 +733,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -786,7 +754,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -1052,6 +1019,7 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -1404,17 +1372,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
---- !u!114 &549616936 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 339880501541707408, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &553001716
 GameObject:
   m_ObjectHideFlags: 0
@@ -1452,8 +1409,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1475,7 +1430,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -200
@@ -1517,7 +1471,7 @@ GameObject:
   - component: {fileID: 590771599}
   - component: {fileID: 590771598}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1604,8 +1558,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1627,7 +1579,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -1708,21 +1659,21 @@ MonoBehaviour:
   layers:
   - name: Plantas
     spriteSkins:
-    - {fileID: 1007493623}
-    - {fileID: 1535251612}
-    - {fileID: 1587207310}
-    - {fileID: 1911200875}
-    - {fileID: 1949563008}
-    - {fileID: 1717003455}
-    - {fileID: 942209648}
-    - {fileID: 549616936}
-    - {fileID: 37541377}
-    - {fileID: 1793459324}
-    - {fileID: 151207993}
-    - {fileID: 1750268020}
-    - {fileID: 782464299}
-    - {fileID: 1114437761}
-    - {fileID: 1184462001}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     bendPerBone: 12
     tipMultiplier: 1.5
     bendSpeed: 3
@@ -1924,7 +1875,7 @@ GameObject:
   - component: {fileID: 738411455}
   - component: {fileID: 738411454}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2011,8 +1962,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2034,7 +1983,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -2049,17 +1997,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &782464299 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8195428021424561842, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1001 &801941057
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2180,8 +2117,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2203,7 +2138,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -2
@@ -2357,6 +2291,7 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -2450,8 +2385,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2473,7 +2406,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -2488,17 +2420,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &942209648 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7439172444303244152, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &943061480
 GameObject:
   m_ObjectHideFlags: 0
@@ -2572,17 +2493,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1286097090427370434, guid: 6a93d9898f5266645bc2dbc59cbd2d43, type: 3}
   m_PrefabInstance: {fileID: 801941057}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1007493623 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2570415780062462762, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1045549035
 GameObject:
   m_ObjectHideFlags: 0
@@ -2780,17 +2690,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9089806067001391007, guid: 6cb908f5542565b46a5fba8a1b4d654f, type: 3}
   m_PrefabInstance: {fileID: 1097097463}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1114437761 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6190708774687704624, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1136325235
 GameObject:
   m_ObjectHideFlags: 0
@@ -2843,8 +2742,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -2866,7 +2763,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -190
@@ -2948,17 +2844,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2963978027121514162, guid: 63fbda8fe11bd9640a9e3c43f967871b, type: 3}
   m_PrefabInstance: {fileID: 1142594925}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1184462001 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7756134072460728354, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1207246683
 GameObject:
   m_ObjectHideFlags: 0
@@ -3069,8 +2954,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3092,7 +2975,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -170
@@ -3119,7 +3001,7 @@ GameObject:
   - component: {fileID: 1305386659}
   - component: {fileID: 1305386660}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3160,8 +3042,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3183,7 +3063,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -3286,8 +3165,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3309,7 +3186,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
@@ -3418,7 +3294,7 @@ GameObject:
   - component: {fileID: 1425071984}
   - component: {fileID: 1425071985}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3459,8 +3335,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3482,7 +3356,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -3600,8 +3473,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3623,7 +3494,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -3650,7 +3520,7 @@ GameObject:
   - component: {fileID: 1479640240}
   - component: {fileID: 1479640241}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3691,8 +3561,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3714,7 +3582,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -3787,7 +3654,7 @@ GameObject:
   - component: {fileID: 1502456669}
   - component: {fileID: 1502456670}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3828,8 +3695,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -3851,7 +3716,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -3924,7 +3788,7 @@ GameObject:
   - component: {fileID: 1503625634}
   - component: {fileID: 1503625633}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4011,8 +3875,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4034,7 +3896,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -4077,7 +3938,7 @@ GameObject:
   - component: {fileID: 1531306698}
   - component: {fileID: 1531306697}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4164,8 +4025,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4187,7 +4046,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -4254,8 +4112,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4277,7 +4133,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -180
@@ -4292,17 +4147,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1535251612 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7238125491887369243, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!4 &1544587453 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2719742450922511402, guid: 227cad7ef125c474bacd7e57f40b4b9d, type: 3}
@@ -4320,7 +4164,7 @@ GameObject:
   - component: {fileID: 1554956537}
   - component: {fileID: 1554956536}
   m_Layer: 0
-  m_Name: hojas
+  m_Name: platformLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4407,8 +4251,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4430,7 +4272,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -4445,17 +4286,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1587207310 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 460320717228959277, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1613303298
 GameObject:
   m_ObjectHideFlags: 0
@@ -4514,7 +4344,7 @@ GameObject:
   - component: {fileID: 1639538459}
   - component: {fileID: 1639538460}
   m_Layer: 0
-  m_Name: bush (2)
+  m_Name: endingLeaves
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4555,8 +4385,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4578,7 +4406,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -4604,7 +4431,7 @@ GameObject:
   - component: {fileID: 1673949657}
   - component: {fileID: 1673949658}
   m_Layer: 0
-  m_Name: bush
+  m_Name: endingBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4645,8 +4472,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4668,7 +4493,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -4687,17 +4511,6 @@ SpriteRenderer:
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3304278002116060471, guid: 227cad7ef125c474bacd7e57f40b4b9d, type: 3}
   m_PrefabInstance: {fileID: 5227902141524055618}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
---- !u!114 &1717003455 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3917979947550762466, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -4728,7 +4541,7 @@ GameObject:
   - component: {fileID: 1719669724}
   - component: {fileID: 1719669725}
   m_Layer: 0
-  m_Name: plane
+  m_Name: platformBase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4769,8 +4582,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -4792,7 +4603,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
@@ -4853,28 +4663,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.63, y: 0.79}
   m_EdgeRadius: 0
---- !u!114 &1750268020 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4218171911170746348, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
---- !u!114 &1793459324 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5455140569359193271, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1806929635
 GameObject:
   m_ObjectHideFlags: 0
@@ -4922,28 +4710,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformsGame.Platform
   stopped: 0
---- !u!114 &1911200875 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5855009913051192530, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
---- !u!114 &1949563008 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3260416478171858756, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
-  m_PrefabInstance: {fileID: 6408423687813932152}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 57c008f954fe54a8bb972de1018a2cb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteSkin
 --- !u!1 &1958613482
 GameObject:
   m_ObjectHideFlags: 0
@@ -5278,9 +5044,73 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 599604142}
     m_Modifications:
+    - target: {fileID: 391661828525099177, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 441880737049036825, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 512664043824813550, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.86
+      objectReference: {fileID: 0}
+    - target: {fileID: 1234727971478856400, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 1263874393468514751, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.990001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1700263550981274572, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 1758613346371216753, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1911614711682461771, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.2300005
+      objectReference: {fileID: 0}
+    - target: {fileID: 1963375749689776455, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 3099775912016162872, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.27
+      objectReference: {fileID: 0}
     - target: {fileID: 3108205181001754804, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
       propertyPath: m_Name
       value: SmallPlants
+      objectReference: {fileID: 0}
+    - target: {fileID: 3736306233561731833, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.2300005
+      objectReference: {fileID: 0}
+    - target: {fileID: 4061054724845822064, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.2300005
+      objectReference: {fileID: 0}
+    - target: {fileID: 4235689968829751607, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 4487653300017332372, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.2900004
+      objectReference: {fileID: 0}
+    - target: {fileID: 4778982352445889387, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.650001
+      objectReference: {fileID: 0}
+    - target: {fileID: 4815119668423450197, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.27
       objectReference: {fileID: 0}
     - target: {fileID: 4951051860859174245, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5321,6 +5151,62 @@ PrefabInstance:
     - target: {fileID: 4951051860859174245, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5054143204425323927, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 5429037098691550397, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.4400005
+      objectReference: {fileID: 0}
+    - target: {fileID: 6050634798067655656, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.940001
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186003020084180121, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 6347517556460573177, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.09
+      objectReference: {fileID: 0}
+    - target: {fileID: 6395710151148325976, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 6934478441279773148, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.4800005
+      objectReference: {fileID: 0}
+    - target: {fileID: 7023956825663105702, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.4800005
+      objectReference: {fileID: 0}
+    - target: {fileID: 7846564658981231554, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.4800005
+      objectReference: {fileID: 0}
+    - target: {fileID: 8012942023576112314, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.7000003
+      objectReference: {fileID: 0}
+    - target: {fileID: 8171664895031905824, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.5800004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8233842347123067396, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.1600003
+      objectReference: {fileID: 0}
+    - target: {fileID: 8785375055809797175, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.7000003
+      objectReference: {fileID: 0}
+    - target: {fileID: 9166515192894149699, guid: d4570b029af996641bb91c97f41eaff9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -9.34
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
